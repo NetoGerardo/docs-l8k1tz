@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://handbook-w57y3z.saturadar88win.cfd/sitemap.xml
